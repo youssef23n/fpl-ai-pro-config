@@ -1,0 +1,98 @@
+{
+  "version": "2026-27",
+  "season": {
+    "label": "2026/27",
+    "startYear": 2026,
+    "endYear": 2027
+  },
+  "images": {
+    "seasonFolder": "premierleague25",
+    "genericFolder": "premierleague",
+    "baseUrl": "https://resources.premierleague.com",
+    "playerPhotoSizes": ["40x40", "110x140", "250x250"],
+    "defaultSize": "110x140"
+  },
+  "fplApi": {
+    "baseUrl": "https://fantasy.premierleague.com/api",
+    "endpoints": {
+      "bootstrap": "/bootstrap-static/",
+      "fixtures": "/fixtures/",
+      "entry": "/entry/{id}/",
+      "teamPicks": "/entry/{id}/event/{event}/picks/",
+      "teamHistory": "/entry/{id}/history/",
+      "live": "/event/{event}/live/",
+      "player": "/element-summary/{id}/",
+      "leagueStandings": "/leagues-classic/{id}/standings/"
+    }
+  },
+  "chips": {
+    "wildcard": { "name": "wildcard", "label": "Wildcard", "maxPerSeason": 2 },
+    "bboost":   { "name": "bboost",   "label": "Bench Boost", "maxPerSeason": 2 },
+    "3xc":      { "name": "3xc",      "label": "Triple Captain", "maxPerSeason": 2 },
+    "freehit":  { "name": "freehit",  "label": "Free Hit", "maxPerSeason": 2 }
+  },
+  "squadRules": {
+    "totalPlayers": 15,
+    "startingPlayers": 11,
+    "benchPlayers": 4,
+    "maxPerTeam": 3,
+    "budget": 1000,
+    "positions": {
+      "GKP": { "id": 1, "select": 2, "minPlay": 1, "maxPlay": 1 },
+      "DEF": { "id": 2, "select": 5, "minPlay": 3, "maxPlay": 5 },
+      "MID": { "id": 3, "select": 5, "minPlay": 2, "maxPlay": 5 },
+      "FWD": { "id": 4, "select": 3, "minPlay": 1, "maxPlay": 3 }
+    }
+  },
+  "scoring": {
+    "minutesShort": 1,
+    "minutesLong": 2,
+    "goalGKP": 10,
+    "goalDEF": 6,
+    "goalMID": 5,
+    "goalFWD": 4,
+    "assist": 3,
+    "cleanSheetGKP": 4,
+    "cleanSheetDEF": 4,
+    "cleanSheetMID": 1,
+    "penaltySaved": 5,
+    "penaltyMissed": -2,
+    "yellowCard": -1,
+    "redCard": -3,
+    "ownGoal": -2,
+    "bonus": 1,
+    "savesPer3": 1,
+    "goalsConcededPer2GKP": -1,
+    "goalsConcededPer2DEF": -1
+  },
+  "playerStatus": {
+    "available":    { "code": "a", "label": "Available",    "color": "#38EF7D", "icon": "checkmark-circle" },
+    "injured":      { "code": "i", "label": "Injured",      "color": "#FF3B30", "icon": "medical" },
+    "doubtful":     { "code": "d", "label": "Doubtful",     "color": "#FF9500", "icon": "warning" },
+    "suspended":    { "code": "s", "label": "Suspended",    "color": "#FF3B30", "icon": "ban" },
+    "unavailable":  { "code": "u", "label": "Unavailable",  "color": "#8E8E93", "icon": "close-circle" }
+  },
+  "difficultyColors": {
+    "1": "#00FF87",
+    "2": "#66FF66",
+    "3": "#FFEB3B",
+    "4": "#FF9800",
+    "5": "#FF1744"
+  },
+  "features": {
+    "widgets": true,
+    "notifications": true,
+    "ads": true,
+    "analytics": true,
+    "xpCalculator": true,
+    "playerComparison": true
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "",
+    "scheduledAt": null
+  },
+  "appMinVersion": "1.0.0",
+  "forceUpdateVersion": null,
+  "announcements": []
+}
